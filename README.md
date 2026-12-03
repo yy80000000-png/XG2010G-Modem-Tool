@@ -40,7 +40,7 @@ python main.py
 
 进行界面截图检查：
 
-[[exe-v7.2-smoke.png](https://github.com/yy80000000-png/XG2010G-Modem-Tool/blob/main/exe-v7.2-smoke.png?raw=true)](https://github.com/yy80000000-png/XG2010G-Modem-Tool/raw/main/exe-v7.2-smoke.png)
+![XG2010G Modem Tool 工作台界面](https://raw.githubusercontent.com/yy80000000-png/XG2010G-Modem-Tool/main/exe-v7.2-smoke.png)
 
 ```powershell
 python main.py --smoke-output dist/gui-smoke.png
